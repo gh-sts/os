@@ -1,19 +1,19 @@
 import threading
 import time
 
-def wokrer():
-    print(f"Thead started")
+def worker():
+    print("Thread started")
     time.sleep(1)
-    print(f"Thread Ended")
+    print("Thread ended")
 
-threads[]
+thread_list = []
 
 for i in range(3):
     t = threading.Thread(target=worker)
-    threads.append(t)
+    thread_list.append(t)
     t.start()
 
-for t in threads:
+for t in thread_list:
     t.join()
 
-print("all Threads done")
+print("All threads done")
